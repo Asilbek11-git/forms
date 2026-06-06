@@ -13,7 +13,7 @@ class KursAriza(models.Model):
     yuborilgan_sana = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
-        return self.toliq_ism
+        return self.toliq_ism 
 
 
 
